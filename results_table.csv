@@ -1,0 +1,9 @@
+,Valid RMSPE
+LightGBM (lr=0.1),0.1153
+LightGBM (lr=0.05),0.1212
+LightGBM (lr=0.01),0.1273
+Baseline: store x dow x promo,0.1419
+Ridge (alpha=0.1),0.1446
+Baseline: store x promo,0.2002
+Baseline: store x dow,0.22
+Baseline: store avg,0.2962
