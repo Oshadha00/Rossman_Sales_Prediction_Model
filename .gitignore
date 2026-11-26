@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Kaggle competition data (download from Kaggle, see README)
+train.csv
+test.csv
+store.csv
+sample_submission.csv
+
+# Generated outputs and trained models
+submission.csv
+*.joblib
+*.pkl
+*.parquet
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
